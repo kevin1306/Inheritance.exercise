@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Inheritance.Backend/Inheritance.Backend.csproj" />
+  <Project Path="Inheritance.Frontend/Inheritance.Frontend.csproj" />
+</Solution>
